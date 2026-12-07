@@ -1,1 +1,11 @@
-Welcome to the kapa_mcp wiki!
+이 위키는 코드 리뷰·CI를 거치지 않는 보조 안내입니다. 정본은 저장소 문서([링크](https://github.com/kapanet-dev/kapa_mcp/blob/main/README.md))입니다.
+
+# kapa_mcp 이용 안내
+
+- **[[클라이언트 연결 FAQ|클라이언트-연결-FAQ]]** — 설치할 버전을 고르고 클라이언트에 등록하기. 정본: [docs/install.md](https://github.com/kapanet-dev/kapa_mcp/blob/main/docs/install.md)
+- **[[연결 문제 해결|연결-문제-해결]]** — 등록은 됐는데 도구가 보이지 않을 때. 정본: [docs/maintenance.md](https://github.com/kapanet-dev/kapa_mcp/blob/main/docs/maintenance.md)
+- **[[도구 사용 사례|도구-사용-사례]]** — 읽기 연결을 시험하거나 특정 문항 찾기. 정본: [docs/maintenance.md](https://github.com/kapanet-dev/kapa_mcp/blob/main/docs/maintenance.md)
+
+정본 확인일: 2026-12-06 (로컬 `main` 기준).
+
+위키 내용은 저장소와 같은 AGPL-3.0-only 조건
